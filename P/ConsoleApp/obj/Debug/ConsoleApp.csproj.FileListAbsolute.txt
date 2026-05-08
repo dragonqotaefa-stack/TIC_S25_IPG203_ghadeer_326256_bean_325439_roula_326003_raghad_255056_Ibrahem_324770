@@ -1,0 +1,4 @@
+C:\Users\GHOST ALQUTAIFA\Desktop\P\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\GHOST ALQUTAIFA\Desktop\P\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\GHOST ALQUTAIFA\Desktop\P\ConsoleApp\obj\Debug\ConsoleApp10.exe
+C:\Users\GHOST ALQUTAIFA\Desktop\P\ConsoleApp\obj\Debug\ConsoleApp10.pdb
